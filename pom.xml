@@ -19,7 +19,7 @@
     </properties>
 
     <dependencies>
-        <!-- JMS -->
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-artemis</artifactId>
@@ -30,13 +30,11 @@
             <version>5.18.4</version>
         </dependency>
 
-        <!-- Web (optional for debugging) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- H2 + JPA (Fraud DB) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
@@ -47,7 +45,6 @@
             <scope>runtime</scope>
         </dependency>
 
-        <!-- JSON -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>

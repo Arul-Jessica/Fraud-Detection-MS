@@ -9,6 +9,6 @@ public class FraudRecord {
     @Id
     public String tradeId;
 
-    public String result; // PASS or FAIL
+    public String result;
 }
 
